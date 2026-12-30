@@ -10,17 +10,13 @@ I'm a data analyst at Kapiva in Bengaluru, working across marketplaces and quick
 
 ## Featured project
 
-<a href="https://github.com/Ruchi361/marketplace-demand-plan-accuracy"><img src="images/demand-plan-accuracy.png" width="100%" alt="The plan looked too high. Stock was too low. The plan was 5.8% above units sold, but only 0.8% above estimated demand."></a>
+### [Demand Plan vs Sales Analysis](https://github.com/Ruchi361/marketplace-demand-plan-accuracy)
 
-### [Why do demand plans miss?](https://github.com/Ruchi361/marketplace-demand-plan-accuracy)
+<a href="https://github.com/Ruchi361/marketplace-demand-plan-accuracy"><img src="images/dashboard.png" width="100%" alt="Excel dashboard comparing planned and sold units by month and by reason. Synthetic data."></a>
 
-A fictional brand kept selling less than planned. The easy answer was to cut the plan. The analysis showed that stock-outs were hiding the real demand, so cutting it would have made shortages worse.
+Compared a year of monthly demand plans with actual sales to find out why they did not match. The plan looked 5.8% too high, but most of that came from stock-outs.
 
-- **SQL:** window functions, gaps and islands, and rules that sort each miss by cause
-- **Python:** a forecast test that uses only the data available on the day of each plan
-- **Quality:** 9 data checks that stop a bad run, and 13 automated tests
-
-[See the code](https://github.com/Ruchi361/marketplace-demand-plan-accuracy/tree/main/sql) &nbsp;·&nbsp; [Read the findings](https://github.com/Ruchi361/marketplace-demand-plan-accuracy#what-i-found) &nbsp;·&nbsp; [Dashboard design](https://github.com/Ruchi361/marketplace-demand-plan-accuracy/blob/main/dashboard/dashboard_documentation.md)
+SQL · Python · Excel &nbsp;|&nbsp; [SQL](https://github.com/Ruchi361/marketplace-demand-plan-accuracy/tree/main/sql) · [Notebook](https://github.com/Ruchi361/marketplace-demand-plan-accuracy/blob/main/notebook/demand_plan_analysis.ipynb) · [Excel dashboard](https://github.com/Ruchi361/marketplace-demand-plan-accuracy/tree/main/dashboard)
 
 ## Selected work at Kapiva
 
@@ -58,7 +54,7 @@ A fictional brand kept selling less than planned. The easy answer was to cut the
 <img alt="SQL" src="https://img.shields.io/badge/SQL-12302c?style=flat-square"> <img alt="BigQuery" src="https://img.shields.io/badge/BigQuery-12302c?style=flat-square&logo=googlebigquery&logoColor=f5b63f"> <img alt="Looker Studio" src="https://img.shields.io/badge/Looker%20Studio-12302c?style=flat-square&logo=looker&logoColor=f5b63f"> <img alt="Google Sheets" src="https://img.shields.io/badge/Google%20Sheets-12302c?style=flat-square&logo=googlesheets&logoColor=f5b63f"> <img alt="Apps Script" src="https://img.shields.io/badge/Apps%20Script-12302c?style=flat-square&logo=googleappsscript&logoColor=f5b63f"> <img alt="Excel" src="https://img.shields.io/badge/Excel-12302c?style=flat-square">
 
 **Used in projects**<br>
-<img alt="Python" src="https://img.shields.io/badge/Python-12302c?style=flat-square&logo=python&logoColor=f5b63f"> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-12302c?style=flat-square&logo=pandas&logoColor=f5b63f"> <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-12302c?style=flat-square&logo=duckdb&logoColor=f5b63f"> <img alt="pytest" src="https://img.shields.io/badge/pytest-12302c?style=flat-square&logo=pytest&logoColor=f5b63f"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-12302c?style=flat-square">
+<img alt="Python" src="https://img.shields.io/badge/Python-12302c?style=flat-square&logo=python&logoColor=f5b63f"> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-12302c?style=flat-square&logo=pandas&logoColor=f5b63f"> <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-12302c?style=flat-square&logo=duckdb&logoColor=f5b63f"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-12302c?style=flat-square">
 
 ## Background
 
