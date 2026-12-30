@@ -4,14 +4,7 @@ I'm a data analyst at Kapiva in Bengaluru, working across marketplaces and quick
 
 **[LinkedIn](https://www.linkedin.com/in/ruchi-pandey-3800282a6/)** &nbsp;·&nbsp; **[Featured project](https://github.com/Ruchi361/marketplace-demand-plan-accuracy)**
 
-<table>
-<tr>
-<td align="center" width="25%"><h2>~12%</h2>better demand<br>forecast accuracy</td>
-<td align="center" width="25%"><h2>~7%</h2>less ad budget<br>leakage</td>
-<td align="center" width="25%"><h2>25+ hrs</h2>of manual work<br>saved each month</td>
-<td align="center" width="25%"><h2>200+</h2>products in monthly<br>demand planning</td>
-</tr>
-</table>
+<img src="images/results.png" width="100%" alt="About 12% better demand forecast accuracy, about 7% less ad budget leakage, 25+ hours of manual work saved each month, 200+ products in monthly demand planning.">
 
 <sub>My own estimates from my work at Kapiva.</sub>
 
