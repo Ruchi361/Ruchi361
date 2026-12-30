@@ -1,59 +1,76 @@
-# Ruchi Pandey
+<img src="images/banner.png" width="100%" alt="Ruchi Pandey, Data Analyst, E-commerce and Quick-Commerce. A chart shows sales falling to zero while a product is out of stock, below the demand plan. Synthetic data.">
 
-Data analyst in e-commerce and quick-commerce, based in Bengaluru. I work on demand planning, pricing checks and marketplace reporting at Kapiva.
+I'm a data analyst at Kapiva in Bengaluru, working across marketplaces and quick-commerce. I plan demand for 200+ products, track what actually sold, and explain the gap. I also build the checks that catch pricing, stock and purchase order problems early.
 
-## Problems I work on
+**[LinkedIn](https://www.linkedin.com/in/ruchi-pandey-3800282a6/)** &nbsp;·&nbsp; **[Featured project](https://github.com/Ruchi361/marketplace-demand-plan-accuracy)**
 
-- **Planning:** how much stock each channel needs, and why sales missed the plan
-- **Pricing and margin:** catching orders billed at the wrong price before they add up
-- **Operations:** replacing manual purchase order and stock checks with automated ones
+<table>
+<tr>
+<td align="center" width="25%"><h2>~12%</h2>better demand<br>forecast accuracy</td>
+<td align="center" width="25%"><h2>~7%</h2>less ad budget<br>leakage</td>
+<td align="center" width="25%"><h2>25+ hrs</h2>of manual work<br>saved each month</td>
+<td align="center" width="25%"><h2>200+</h2>products in monthly<br>demand planning</td>
+</tr>
+</table>
 
-## Results
+<sub>My own estimates from my work at Kapiva.</sub>
 
-My own estimates from work at Kapiva:
+## Featured project
 
-- About 12% better demand forecast accuracy
-- About 7% less ad budget leakage
-- 25+ hours of manual work saved each month
-- 200+ SKUs covered in monthly demand planning
+<a href="https://github.com/Ruchi361/marketplace-demand-plan-accuracy"><img src="images/demand-plan-accuracy.png" width="100%" alt="The plan looked too high. Stock was too low. The plan was 5.8% above units sold, but only 0.8% above estimated demand."></a>
 
-## Work timeline
+### [Why do demand plans miss?](https://github.com/Ruchi361/marketplace-demand-plan-accuracy)
 
-One main project from each quarter of my work at Kapiva, described in general terms.
+A fictional brand kept selling less than planned. The easy answer was to cut the plan. The analysis showed that stock-outs were hiding the real demand, so cutting it would have made shortages worse.
 
-| Period | Project | What I did | Tools |
-|---|---|---|---|
-| Oct–Dec 2026 | Demand plan accuracy review | Compared earlier demand plans with actual sales by channel and SKU, and flagged the largest gaps for the planning review | Google Sheets |
-| Jul–Sep 2026 | Purchase order follow-up automation | Piloted and launched daily alerts for pending quick-commerce purchase orders | Apps Script, BigQuery |
-| Apr–Jun 2026 | Stock cover tracker | Built days-on-hand and demand-versus-offtake tracking by channel | Google Sheets |
-| Jan–Mar 2026 | Fill rate and root cause reporting | Automated fill rate reporting and Flipkart root cause analysis | BigQuery, Looker Studio |
-| Oct–Dec 2025 | Demand planning automation | Automated the monthly demand planning process and built a demand-versus-sales view | SQL, BigQuery |
-| Jul–Sep 2025 | Price and margin alerts | Completed daily checks that flag orders billed at the wrong price or margin | SQL, BigQuery, Slack |
-| Apr–Jun 2025 | Ad spend tracking | Set up tracking for Amazon and Flipkart ad spend | Google Sheets |
-| Jan–Mar 2025 | Order tracking | Tracked quick-commerce purchase orders and pending deliveries | Google Sheets |
+- **SQL:** window functions, gaps and islands, and rules that sort each miss by cause
+- **Python:** a forecast test that uses only the data available on the day of each plan
+- **Quality:** 9 data checks that stop a bad run, and 13 automated tests
 
-## Portfolio projects
+[See the code](https://github.com/Ruchi361/marketplace-demand-plan-accuracy/tree/main/sql) &nbsp;·&nbsp; [Read the findings](https://github.com/Ruchi361/marketplace-demand-plan-accuracy#what-i-found) &nbsp;·&nbsp; [Dashboard design](https://github.com/Ruchi361/marketplace-demand-plan-accuracy/blob/main/dashboard/dashboard_documentation.md)
 
-| Project | Business question | What it shows |
+## Selected work at Kapiva
+
+<table>
+<tr>
+<td width="50%" valign="top"><h4>Demand planning automation</h4>Automated the monthly plan and built a view that compares it with sales by product and channel.<br><br><sub>SQL · BigQuery</sub></td>
+<td width="50%" valign="top"><h4>Price and margin alerts</h4>Built daily checks that flag orders billed at the wrong price or margin.<br><br><sub>SQL · BigQuery · Slack</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h4>Purchase order follow-up</h4>Replaced manual tracking of quick-commerce orders with daily alerts for the ones still pending.<br><br><sub>Apps Script · BigQuery</sub></td>
+<td width="50%" valign="top"><h4>Fill rate and root cause reporting</h4>Automated fill rate reporting and the analysis behind changes in Flipkart sales.<br><br><sub>BigQuery · Looker Studio</sub></td>
+</tr>
+</table>
+
+<details>
+<summary><b>Two-year timeline, one project per quarter</b></summary>
+<br>
+
+| Period | Project | Tools |
 |---|---|---|
-| [Demand plan accuracy](https://github.com/Ruchi361/marketplace-demand-plan-accuracy) | Why do demand plans miss, and who should act? | SQL window functions, root cause rules, forecast testing in Python, data quality checks |
+| Oct–Dec 2026 | Demand plan accuracy review | Google Sheets |
+| Jul–Sep 2026 | Purchase order follow-up automation | Apps Script, BigQuery |
+| Apr–Jun 2026 | Stock cover tracker | Google Sheets |
+| Jan–Mar 2026 | Fill rate and root cause reporting | BigQuery, Looker Studio |
+| Oct–Dec 2025 | Demand planning automation | SQL, BigQuery |
+| Jul–Sep 2025 | Price and margin alerts | SQL, BigQuery, Slack |
+| Apr–Jun 2025 | Ad spend tracking | Google Sheets |
+| Jan–Mar 2025 | Order tracking | Google Sheets |
 
-This project uses synthetic data. More are in progress.
+</details>
 
-## Tools
+## Toolkit
 
-**Daily work:** SQL, BigQuery, Looker Studio, Google Sheets, Excel, Google Apps Script
+**Used daily**<br>
+<img alt="SQL" src="https://img.shields.io/badge/SQL-12302c?style=flat-square"> <img alt="BigQuery" src="https://img.shields.io/badge/BigQuery-12302c?style=flat-square&logo=googlebigquery&logoColor=f5b63f"> <img alt="Looker Studio" src="https://img.shields.io/badge/Looker%20Studio-12302c?style=flat-square&logo=looker&logoColor=f5b63f"> <img alt="Google Sheets" src="https://img.shields.io/badge/Google%20Sheets-12302c?style=flat-square&logo=googlesheets&logoColor=f5b63f"> <img alt="Apps Script" src="https://img.shields.io/badge/Apps%20Script-12302c?style=flat-square&logo=googleappsscript&logoColor=f5b63f"> <img alt="Excel" src="https://img.shields.io/badge/Excel-12302c?style=flat-square">
 
-**Projects:** Python (Pandas), Power BI
+**Used in projects**<br>
+<img alt="Python" src="https://img.shields.io/badge/Python-12302c?style=flat-square&logo=python&logoColor=f5b63f"> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-12302c?style=flat-square&logo=pandas&logoColor=f5b63f"> <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-12302c?style=flat-square&logo=duckdb&logoColor=f5b63f"> <img alt="pytest" src="https://img.shields.io/badge/pytest-12302c?style=flat-square&logo=pytest&logoColor=f5b63f"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-12302c?style=flat-square">
 
 ## Background
 
-M.Sc. in Physics, followed by a data analytics programme at Masai School.
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/ruchi-pandey-3800282a6/)
+M.Sc. in Physics, then a data analytics programme at Masai School. Joined Kapiva in 2024 and was promoted in about a year.
 
 ---
 
-*My portfolio projects use synthetic data and fictional companies. The projects contain no employer data, code or results.*
+<sub>Portfolio projects use synthetic data and fictional companies. They contain no employer data, code or results. Work at Kapiva is described in general terms.</sub>
