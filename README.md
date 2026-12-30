@@ -34,13 +34,11 @@ One main project from each quarter of my work at Kapiva, described in general te
 
 ## Portfolio projects
 
-I'm currently building a set of projects based on common e-commerce problems. Each one will include the SQL, Python, tests and a written recommendation.
-
-<!-- Add a row only when the project is finished and public.
-| Project | Business question | Methods |
+| Project | Business question | What it shows |
 |---|---|---|
-| [project-name](https://github.com/USERNAME/project-name) | The question it answers | SQL, Python |
--->
+| [Demand plan accuracy](https://github.com/Ruchi361/marketplace-demand-plan-accuracy) | Why do demand plans miss, and who should act? | SQL window functions, root cause rules, forecast testing in Python, data quality checks |
+
+This project uses synthetic data. More are in progress.
 
 ## Tools
 
