@@ -18,6 +18,22 @@ Compared a year of monthly demand plans with actual sales to find out why they d
 
 SQL · Python · Excel &nbsp;|&nbsp; [SQL](https://github.com/Ruchi361/marketplace-demand-plan-accuracy/tree/main/sql) · [Notebook](https://github.com/Ruchi361/marketplace-demand-plan-accuracy/blob/main/notebook/demand_plan_analysis.ipynb) · [Excel dashboard](https://github.com/Ruchi361/marketplace-demand-plan-accuracy/tree/main/dashboard)
 
+## All projects
+
+| Project | What it does | Tools |
+|---|---|---|
+| [Demand Planning](https://github.com/Ruchi361/demand-planning-automation) | Monthly demand plan from sales, stock and open orders | Python |
+| [Plan vs Sales](https://github.com/Ruchi361/marketplace-demand-plan-accuracy) | Why sales were different from the plan | SQL, Python, Excel |
+| [Price and Margin Checks](https://github.com/Ruchi361/price-margin-billing-checks) | Finds wrong MRP, wrong margin and double billing | SQL, Python, Slack |
+| [Ad Spend Tracking](https://github.com/Ruchi361/ad-spend-tracking) | Finds ad spend that did not bring sales | SQL, Python |
+| [Fill Rate Root Cause](https://github.com/Ruchi361/fill-rate-root-cause-analysis) | Why the fill rate dropped, down to product level | SQL, Python |
+| [Sales Target and Cancellations](https://github.com/Ruchi361/sales-target-and-cancellation-report) | Monthly Excel report of target, sales and lost value | SQL, Python, Excel |
+| [Conversion Funnel](https://github.com/Ruchi361/conversion-funnel-analysis) | Where customers leave, and if a drop is real | SQL, Python |
+| [PO Follow-up](https://github.com/Ruchi361/po-follow-up-automation) | Daily email of pending purchase orders | Apps Script |
+| [Stock Cover Tracker](https://github.com/Ruchi361/stock-cover-tracker) | Days of stock left and what to send next | Excel |
+
+These are based on the type of work I do. I built them again with made-up data, so nothing from my company is shared.
+
 ## Selected work at Kapiva
 
 <table>
@@ -30,23 +46,6 @@ SQL · Python · Excel &nbsp;|&nbsp; [SQL](https://github.com/Ruchi361/marketpla
 <td width="50%" valign="top"><h4>Fill rate and root cause reporting</h4>Automated fill rate reporting and the analysis behind changes in Flipkart sales.<br><br><sub>BigQuery · Looker Studio</sub></td>
 </tr>
 </table>
-
-<details>
-<summary><b>Two-year timeline, one project per quarter</b></summary>
-<br>
-
-| Period | Project | Tools |
-|---|---|---|
-| Oct–Dec 2026 | Demand plan accuracy review | Google Sheets |
-| Jul–Sep 2026 | Purchase order follow-up automation | Apps Script, BigQuery |
-| Apr–Jun 2026 | Stock cover tracker | Google Sheets |
-| Jan–Mar 2026 | Fill rate and root cause reporting | BigQuery, Looker Studio |
-| Oct–Dec 2025 | Demand planning automation | SQL, BigQuery |
-| Jul–Sep 2025 | Price and margin alerts | SQL, BigQuery, Slack |
-| Apr–Jun 2025 | Ad spend tracking | Google Sheets |
-| Jan–Mar 2025 | Order tracking | Google Sheets |
-
-</details>
 
 ## Toolkit
 
